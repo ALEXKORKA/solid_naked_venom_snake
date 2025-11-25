@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Simple Wallet dApp</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Simple Wallet</h1>
+    <p><strong>Баланс кошелька:</strong> <span id="balance">0.0</span> ETH</p>
+    <button id="connectBtn">Подключить MetaMask</button>
+
+    <div class="fund-section">
+      <h3>Пополнить кошелёк</h3>
+      <input type="number" id="depositAmount" placeholder="Сумма в ETH" step="0.001" />
+      <button id="depositBtn">Отправить</button>
+    </div>
+
+    <div class="withdraw-section">
+      <h3>Вывести средства (только владелец)</h3>
+      <input type="number" id="withdrawAmount" placeholder="Сумма в ETH" step="0.001" />
+      <button id="withdrawBtn">Вывести</button>
+    </div>
+
+    <p><strong>Адрес контракта:</strong> <span id="contractAddress">...</span></p>
+  </div>
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.11.0/ethers.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

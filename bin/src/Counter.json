@@ -1,0 +1,295 @@
+{
+    "contractName": "Counter",
+    "abi": [
+        {
+            "inputs": [],
+            "name": "count",
+            "outputs": [
+                {
+                    "internalType": "uint256",
+                    "name": "",
+                    "type": "uint256"
+                }
+            ],
+            "stateMutability": "view",
+            "type": "function"
+        },
+        {
+            "inputs": [],
+            "name": "decrement",
+            "outputs": [],
+            "stateMutability": "nonpayable",
+            "type": "function"
+        },
+        {
+            "inputs": [],
+            "name": "increment",
+            "outputs": [],
+            "stateMutability": "nonpayable",
+            "type": "function"
+        }
+    ],
+    "metadata": "{\"compiler\":{\"version\":\"0.8.30+commit.73712a01\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"inputs\":[],\"name\":\"count\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"decrement\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"increment\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"}],\"devdoc\":{\"kind\":\"dev\",\"methods\":{},\"version\":1},\"userdoc\":{\"kind\":\"user\",\"methods\":{},\"version\":1}},\"settings\":{\"compilationTarget\":{\"c:/Users/user/Desktop/MySolidityProject/MyProject/src/Counter.sol\":\"Counter\"},\"evmVersion\":\"prague\",\"libraries\":{},\"metadata\":{\"bytecodeHash\":\"ipfs\"},\"optimizer\":{\"enabled\":true,\"runs\":200},\"remappings\":[],\"viaIR\":true},\"sources\":{\"c:/Users/user/Desktop/MySolidityProject/MyProject/src/Counter.sol\":{\"keccak256\":\"0x5e6cf6a6f88b4f9064fec4903fafe24121de2090f69537c626c4892c9b32cfae\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://8af40bf1793da16264b73d6bf44f6a51c6071dfd7a288d39e9687f54e5773bde\",\"dweb:/ipfs/QmYQY2ARYRrJXonhqtbJi34P5NrmBkj2PxJp6CQGseC3Yg\"]}},\"version\":1}",
+    "bytecode": "6080806040523460135760da908160188239f35b5f80fdfe60808060405260043610156011575f80fd5b5f3560e01c90816306661abd14608d575080632baeceb714606f5763d09de08a146039575f80fd5b34606b575f366003190112606b575f54600181018091116057575f55005b634e487b7160e01b5f52601160045260245ffd5b5f80fd5b34606b575f366003190112606b575f545f1981019081116057575f55005b34606b575f366003190112606b576020905f548152f3fea2646970667358221220b7f417b0203872b4cf297b869a4793006577a32ff20ba6d05dcbaeb6d932259664736f6c634300081e0033",
+    "deployedBytecode": "60808060405260043610156011575f80fd5b5f3560e01c90816306661abd14608d575080632baeceb714606f5763d09de08a146039575f80fd5b34606b575f366003190112606b575f54600181018091116057575f55005b634e487b7160e01b5f52601160045260245ffd5b5f80fd5b34606b575f366003190112606b575f545f1981019081116057575f55005b34606b575f366003190112606b576020905f548152f3fea2646970667358221220b7f417b0203872b4cf297b869a4793006577a32ff20ba6d05dcbaeb6d932259664736f6c634300081e0033",
+    "sourceMap": "61:175:19:-:0;;;;;;;;;;;;;;;;;",
+    "deployedSourceMap": "61:175:19:-:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;61:175:19;;;;;;159:1;61:175;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;61:175:19;;;;;;-1:-1:-1;;61:175:19;;;;;;;;;;;;;;;;-1:-1:-1;;61:175:19;;;;;;;;;;",
+    "sourcePath": "c:/Users/user/Desktop/MySolidityProject/MyProject/src/Counter.sol",
+    "compiler": {
+        "name": "solc",
+        "version": "0.8.30+commit.73712a01"
+    },
+    "ast": {
+        "absolutePath": "c:/Users/user/Desktop/MySolidityProject/MyProject/src/Counter.sol",
+        "exportedSymbols": {
+            "Counter": [
+                39729
+            ]
+        },
+        "id": 39730,
+        "license": "MIT",
+        "nodeType": "SourceUnit",
+        "nodes": [
+            {
+                "id": 39710,
+                "literals": [
+                    "solidity",
+                    "^",
+                    "0.8",
+                    ".21"
+                ],
+                "nodeType": "PragmaDirective",
+                "src": "33:24:19"
+            },
+            {
+                "abstract": false,
+                "baseContracts": [],
+                "canonicalName": "Counter",
+                "contractDependencies": [],
+                "contractKind": "contract",
+                "fullyImplemented": true,
+                "id": 39729,
+                "linearizedBaseContracts": [
+                    39729
+                ],
+                "name": "Counter",
+                "nameLocation": "70:7:19",
+                "nodeType": "ContractDefinition",
+                "nodes": [
+                    {
+                        "constant": false,
+                        "functionSelector": "06661abd",
+                        "id": 39712,
+                        "mutability": "mutable",
+                        "name": "count",
+                        "nameLocation": "97:5:19",
+                        "nodeType": "VariableDeclaration",
+                        "scope": 39729,
+                        "src": "85:17:19",
+                        "stateVariable": true,
+                        "storageLocation": "default",
+                        "typeDescriptions": {
+                            "typeIdentifier": "t_uint256",
+                            "typeString": "uint256"
+                        },
+                        "typeName": {
+                            "id": 39711,
+                            "name": "uint",
+                            "nodeType": "ElementaryTypeName",
+                            "src": "85:4:19",
+                            "typeDescriptions": {
+                                "typeIdentifier": "t_uint256",
+                                "typeString": "uint256"
+                            }
+                        },
+                        "visibility": "public"
+                    },
+                    {
+                        "body": {
+                            "id": 39719,
+                            "nodeType": "Block",
+                            "src": "139:29:19",
+                            "statements": [
+                                {
+                                    "expression": {
+                                        "id": 39717,
+                                        "isConstant": false,
+                                        "isLValue": false,
+                                        "isPure": false,
+                                        "lValueRequested": false,
+                                        "leftHandSide": {
+                                            "id": 39715,
+                                            "name": "count",
+                                            "nodeType": "Identifier",
+                                            "overloadedDeclarations": [],
+                                            "referencedDeclaration": 39712,
+                                            "src": "150:5:19",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_uint256",
+                                                "typeString": "uint256"
+                                            }
+                                        },
+                                        "nodeType": "Assignment",
+                                        "operator": "+=",
+                                        "rightHandSide": {
+                                            "hexValue": "31",
+                                            "id": 39716,
+                                            "isConstant": false,
+                                            "isLValue": false,
+                                            "isPure": true,
+                                            "kind": "number",
+                                            "lValueRequested": false,
+                                            "nodeType": "Literal",
+                                            "src": "159:1:19",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_rational_1_by_1",
+                                                "typeString": "int_const 1"
+                                            },
+                                            "value": "1"
+                                        },
+                                        "src": "150:10:19",
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_uint256",
+                                            "typeString": "uint256"
+                                        }
+                                    },
+                                    "id": 39718,
+                                    "nodeType": "ExpressionStatement",
+                                    "src": "150:10:19"
+                                }
+                            ]
+                        },
+                        "functionSelector": "d09de08a",
+                        "id": 39720,
+                        "implemented": true,
+                        "kind": "function",
+                        "modifiers": [],
+                        "name": "increment",
+                        "nameLocation": "120:9:19",
+                        "nodeType": "FunctionDefinition",
+                        "parameters": {
+                            "id": 39713,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "129:2:19"
+                        },
+                        "returnParameters": {
+                            "id": 39714,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "139:0:19"
+                        },
+                        "scope": 39729,
+                        "src": "111:57:19",
+                        "stateMutability": "nonpayable",
+                        "virtual": false,
+                        "visibility": "public"
+                    },
+                    {
+                        "body": {
+                            "id": 39727,
+                            "nodeType": "Block",
+                            "src": "204:29:19",
+                            "statements": [
+                                {
+                                    "expression": {
+                                        "id": 39725,
+                                        "isConstant": false,
+                                        "isLValue": false,
+                                        "isPure": false,
+                                        "lValueRequested": false,
+                                        "leftHandSide": {
+                                            "id": 39723,
+                                            "name": "count",
+                                            "nodeType": "Identifier",
+                                            "overloadedDeclarations": [],
+                                            "referencedDeclaration": 39712,
+                                            "src": "215:5:19",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_uint256",
+                                                "typeString": "uint256"
+                                            }
+                                        },
+                                        "nodeType": "Assignment",
+                                        "operator": "-=",
+                                        "rightHandSide": {
+                                            "hexValue": "31",
+                                            "id": 39724,
+                                            "isConstant": false,
+                                            "isLValue": false,
+                                            "isPure": true,
+                                            "kind": "number",
+                                            "lValueRequested": false,
+                                            "nodeType": "Literal",
+                                            "src": "224:1:19",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_rational_1_by_1",
+                                                "typeString": "int_const 1"
+                                            },
+                                            "value": "1"
+                                        },
+                                        "src": "215:10:19",
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_uint256",
+                                            "typeString": "uint256"
+                                        }
+                                    },
+                                    "id": 39726,
+                                    "nodeType": "ExpressionStatement",
+                                    "src": "215:10:19"
+                                }
+                            ]
+                        },
+                        "functionSelector": "2baeceb7",
+                        "id": 39728,
+                        "implemented": true,
+                        "kind": "function",
+                        "modifiers": [],
+                        "name": "decrement",
+                        "nameLocation": "185:9:19",
+                        "nodeType": "FunctionDefinition",
+                        "parameters": {
+                            "id": 39721,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "194:2:19"
+                        },
+                        "returnParameters": {
+                            "id": 39722,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "204:0:19"
+                        },
+                        "scope": 39729,
+                        "src": "176:57:19",
+                        "stateMutability": "nonpayable",
+                        "virtual": false,
+                        "visibility": "public"
+                    }
+                ],
+                "scope": 39730,
+                "src": "61:175:19",
+                "usedErrors": [],
+                "usedEvents": []
+            }
+        ],
+        "src": "33:205:19"
+    },
+    "functionHashes": {
+        "count()": "06661abd",
+        "decrement()": "2baeceb7",
+        "increment()": "d09de08a"
+    },
+    "gasEstimates": {
+        "creation": {
+            "codeDepositCost": "43600",
+            "executionCost": "99",
+            "totalCost": "43699"
+        },
+        "external": {
+            "count()": "2247",
+            "decrement()": "24388",
+            "increment()": "24405"
+        }
+    }
+}

@@ -1,0 +1,1596 @@
+{
+    "contractName": "Kirito",
+    "abi": [
+        {
+            "inputs": [],
+            "stateMutability": "nonpayable",
+            "type": "constructor"
+        },
+        {
+            "inputs": [],
+            "name": "Deposite",
+            "outputs": [],
+            "stateMutability": "payable",
+            "type": "function"
+        },
+        {
+            "inputs": [],
+            "name": "OWNER",
+            "outputs": [
+                {
+                    "internalType": "address",
+                    "name": "",
+                    "type": "address"
+                }
+            ],
+            "stateMutability": "view",
+            "type": "function"
+        },
+        {
+            "inputs": [],
+            "name": "ReturnCurrentBalance",
+            "outputs": [
+                {
+                    "internalType": "uint256",
+                    "name": "",
+                    "type": "uint256"
+                }
+            ],
+            "stateMutability": "view",
+            "type": "function"
+        },
+        {
+            "inputs": [
+                {
+                    "internalType": "address payable",
+                    "name": "recipient",
+                    "type": "address"
+                },
+                {
+                    "internalType": "uint256",
+                    "name": "amount",
+                    "type": "uint256"
+                }
+            ],
+            "name": "SendMoneyTo",
+            "outputs": [],
+            "stateMutability": "nonpayable",
+            "type": "function"
+        },
+        {
+            "inputs": [
+                {
+                    "internalType": "uint256",
+                    "name": "amount",
+                    "type": "uint256"
+                }
+            ],
+            "name": "Withdraw",
+            "outputs": [],
+            "stateMutability": "nonpayable",
+            "type": "function"
+        },
+        {
+            "inputs": [],
+            "name": "WithdrawAllMoney",
+            "outputs": [],
+            "stateMutability": "nonpayable",
+            "type": "function"
+        },
+        {
+            "inputs": [],
+            "name": "balance",
+            "outputs": [
+                {
+                    "internalType": "uint256",
+                    "name": "",
+                    "type": "uint256"
+                }
+            ],
+            "stateMutability": "view",
+            "type": "function"
+        }
+    ],
+    "metadata": "{\"compiler\":{\"version\":\"0.8.30+commit.73712a01\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"inputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"constructor\"},{\"inputs\":[],\"name\":\"Deposite\",\"outputs\":[],\"stateMutability\":\"payable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"OWNER\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"ReturnCurrentBalance\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"address payable\",\"name\":\"recipient\",\"type\":\"address\"},{\"internalType\":\"uint256\",\"name\":\"amount\",\"type\":\"uint256\"}],\"name\":\"SendMoneyTo\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"amount\",\"type\":\"uint256\"}],\"name\":\"Withdraw\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"WithdrawAllMoney\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"balance\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"}],\"devdoc\":{\"kind\":\"dev\",\"methods\":{},\"version\":1},\"userdoc\":{\"kind\":\"user\",\"methods\":{},\"version\":1}},\"settings\":{\"compilationTarget\":{\"c:/Users/user/Desktop/MySolidityProject/MyProject/src/Kirito.sol\":\"Kirito\"},\"evmVersion\":\"prague\",\"libraries\":{},\"metadata\":{\"bytecodeHash\":\"ipfs\"},\"optimizer\":{\"enabled\":true,\"runs\":200},\"remappings\":[],\"viaIR\":true},\"sources\":{\"c:/Users/user/Desktop/MySolidityProject/MyProject/src/Kirito.sol\":{\"keccak256\":\"0x173c445d23fbde2167229373249fd12ae8c6f5663da5d4cb379244556ea93dac\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://077eedaed697d589134a4584f1bea0f980a5c2288c7ffcd1519ae5a97d654659\",\"dweb:/ipfs/QmXiPV8Ppi8ojPkBkX6YTUDmB1hkaCmNCWXkxEvDnp9R1Q\"]}},\"version\":1}",
+    "bytecode": "608080604052346026575f80546001600160a01b031916331790556102ec908161002b8239f35b5f80fdfe6080806040526004361015610012575f80fd5b5f3560e01c908163117803e3146101df575080635b6b431d146101b257806361bbd6eb1461016e578063b69ef8a814610151578063da65d98914610120578063da68b4b4146100ef5763e90c8cc114610069575f80fd5b346100eb5760403660031901126100eb576004356001600160a01b038116908190036100eb575f80808093602435906100ac60018060a01b038454163314610201565b6100c4826001546100bf8282101561025d565b6102a9565b6001558282156100e2575bf1156100d757005b6040513d5f823e3d90fd5b506108fc6100cf565b5f80fd5b5f3660031901126100eb5760015434810180911161010c57600155005b634e487b7160e01b5f52601160045260245ffd5b346100eb575f3660031901126100eb5761014460018060a01b035f54163314610201565b6020600154604051908152f35b346100eb575f3660031901126100eb576020600154604051908152f35b346100eb575f3660031901126100eb575f80548190819081906001600160a01b031661019b338214610201565b60015490826001558282156100e257f1156100d757005b346100eb5760203660031901126100eb575f80808060043560018060a01b038254166100ac813314610201565b346100eb575f3660031901126100eb575f546001600160a01b03168152602090f35b1561020857565b60405162461bcd60e51b815260206004820152602760248201527f596f7520617265206e6f7420746865206f776e6572206f66207468697320636f604482015266373a3930b1ba1760c91b6064820152608490fd5b1561026457565b60405162461bcd60e51b815260206004820152601d60248201527f496e73756666696369656e7420636f6e74726163742062616c616e63650000006044820152606490fd5b9190820391821161010c5756fea264697066735822122077cdc7cf9fc097c06f1d59db733848dd361f49bf419fe8feb3db944164c3370e64736f6c634300081e0033",
+    "deployedBytecode": "6080806040526004361015610012575f80fd5b5f3560e01c908163117803e3146101df575080635b6b431d146101b257806361bbd6eb1461016e578063b69ef8a814610151578063da65d98914610120578063da68b4b4146100ef5763e90c8cc114610069575f80fd5b346100eb5760403660031901126100eb576004356001600160a01b038116908190036100eb575f80808093602435906100ac60018060a01b038454163314610201565b6100c4826001546100bf8282101561025d565b6102a9565b6001558282156100e2575bf1156100d757005b6040513d5f823e3d90fd5b506108fc6100cf565b5f80fd5b5f3660031901126100eb5760015434810180911161010c57600155005b634e487b7160e01b5f52601160045260245ffd5b346100eb575f3660031901126100eb5761014460018060a01b035f54163314610201565b6020600154604051908152f35b346100eb575f3660031901126100eb576020600154604051908152f35b346100eb575f3660031901126100eb575f80548190819081906001600160a01b031661019b338214610201565b60015490826001558282156100e257f1156100d757005b346100eb5760203660031901126100eb575f80808060043560018060a01b038254166100ac813314610201565b346100eb575f3660031901126100eb575f546001600160a01b03168152602090f35b1561020857565b60405162461bcd60e51b815260206004820152602760248201527f596f7520617265206e6f7420746865206f776e6572206f66207468697320636f604482015266373a3930b1ba1760c91b6064820152608490fd5b1561026457565b60405162461bcd60e51b815260206004820152601d60248201527f496e73756666696369656e7420636f6e74726163742062616c616e63650000006044820152606490fd5b9190820391821161010c5756fea264697066735822122077cdc7cf9fc097c06f1d59db733848dd361f49bf419fe8feb3db944164c3370e64736f6c634300081e0033",
+    "sourceMap": "61:1046:20:-:0;;;;;;;138:18;61:1046;;-1:-1:-1;;;;;;61:1046:20;146:10;61:1046;;;;;;;;;;;;;",
+    "deployedSourceMap": "61:1046:20:-:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;61:1046:20;;;;;;-1:-1:-1;;;;;61:1046:20;;;;;;;;;;;;;;;;230:71;61:1046;;;;;;;;238:10;:19;230:71;:::i;:::-;1042:17;61:1046;;;972:59;980:17;;;;972:59;:::i;:::-;1042:17;:::i;:::-;61:1046;;1070:26;;;;;61:1046;1070:26;;;;61:1046;1070:26;61:1046;;;;;;;;;1070:26;;;;;61:1046;;;;;;;-1:-1:-1;;61:1046:20;;;;377:20;61:1046;388:9;61:1046;;;;;;;377:20;61:1046;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;61:1046:20;;;;230:71;61:1046;;;;;;;;238:10;:19;230:71;:::i;:::-;61:1046;499:7;61:1046;;;;;;;;;;;;;-1:-1:-1;;61:1046:20;;;;;172:19;61:1046;;;;;;;;;;;;;-1:-1:-1;;61:1046:20;;;;;;;;;;;;;-1:-1:-1;;;;;61:1046:20;230:71;238:10;:19;;230:71;:::i;:::-;796:7;61:1046;;;796:7;61:1046;836:31;;;;;;;;;61:1046;;;;;;;-1:-1:-1;;61:1046:20;;;;;;;;;;;;;;;;;;230:71;238:10;;:19;230:71;:::i;61:1046::-;;;;;;-1:-1:-1;;61:1046:20;;;;;;-1:-1:-1;;;;;61:1046:20;;;;;;;;;;:::o;:::-;;;-1:-1:-1;;;61:1046:20;;;;;;;;;;;;;;;;;-1:-1:-1;;;61:1046:20;;;;;;;;;;;:::o;:::-;;;-1:-1:-1;;;61:1046:20;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::o",
+    "sourcePath": "c:/Users/user/Desktop/MySolidityProject/MyProject/src/Kirito.sol",
+    "compiler": {
+        "name": "solc",
+        "version": "0.8.30+commit.73712a01"
+    },
+    "ast": {
+        "absolutePath": "c:/Users/user/Desktop/MySolidityProject/MyProject/src/Kirito.sol",
+        "exportedSymbols": {
+            "Kirito": [
+                39852
+            ]
+        },
+        "id": 39853,
+        "license": "MIT",
+        "nodeType": "SourceUnit",
+        "nodes": [
+            {
+                "id": 39731,
+                "literals": [
+                    "solidity",
+                    "^",
+                    "0.8",
+                    ".30"
+                ],
+                "nodeType": "PragmaDirective",
+                "src": "33:24:20"
+            },
+            {
+                "abstract": false,
+                "baseContracts": [],
+                "canonicalName": "Kirito",
+                "contractDependencies": [],
+                "contractKind": "contract",
+                "fullyImplemented": true,
+                "id": 39852,
+                "linearizedBaseContracts": [
+                    39852
+                ],
+                "name": "Kirito",
+                "nameLocation": "70:6:20",
+                "nodeType": "ContractDefinition",
+                "nodes": [
+                    {
+                        "constant": false,
+                        "functionSelector": "117803e3",
+                        "id": 39733,
+                        "mutability": "mutable",
+                        "name": "OWNER",
+                        "nameLocation": "99:5:20",
+                        "nodeType": "VariableDeclaration",
+                        "scope": 39852,
+                        "src": "84:20:20",
+                        "stateVariable": true,
+                        "storageLocation": "default",
+                        "typeDescriptions": {
+                            "typeIdentifier": "t_address",
+                            "typeString": "address"
+                        },
+                        "typeName": {
+                            "id": 39732,
+                            "name": "address",
+                            "nodeType": "ElementaryTypeName",
+                            "src": "84:7:20",
+                            "stateMutability": "nonpayable",
+                            "typeDescriptions": {
+                                "typeIdentifier": "t_address",
+                                "typeString": "address"
+                            }
+                        },
+                        "visibility": "public"
+                    },
+                    {
+                        "body": {
+                            "id": 39741,
+                            "nodeType": "Block",
+                            "src": "127:37:20",
+                            "statements": [
+                                {
+                                    "expression": {
+                                        "id": 39739,
+                                        "isConstant": false,
+                                        "isLValue": false,
+                                        "isPure": false,
+                                        "lValueRequested": false,
+                                        "leftHandSide": {
+                                            "id": 39736,
+                                            "name": "OWNER",
+                                            "nodeType": "Identifier",
+                                            "overloadedDeclarations": [],
+                                            "referencedDeclaration": 39733,
+                                            "src": "138:5:20",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_address",
+                                                "typeString": "address"
+                                            }
+                                        },
+                                        "nodeType": "Assignment",
+                                        "operator": "=",
+                                        "rightHandSide": {
+                                            "expression": {
+                                                "id": 39737,
+                                                "name": "msg",
+                                                "nodeType": "Identifier",
+                                                "overloadedDeclarations": [],
+                                                "referencedDeclaration": 4294967281,
+                                                "src": "146:3:20",
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_magic_message",
+                                                    "typeString": "msg"
+                                                }
+                                            },
+                                            "id": 39738,
+                                            "isConstant": false,
+                                            "isLValue": false,
+                                            "isPure": false,
+                                            "lValueRequested": false,
+                                            "memberLocation": "150:6:20",
+                                            "memberName": "sender",
+                                            "nodeType": "MemberAccess",
+                                            "src": "146:10:20",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_address",
+                                                "typeString": "address"
+                                            }
+                                        },
+                                        "src": "138:18:20",
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_address",
+                                            "typeString": "address"
+                                        }
+                                    },
+                                    "id": 39740,
+                                    "nodeType": "ExpressionStatement",
+                                    "src": "138:18:20"
+                                }
+                            ]
+                        },
+                        "id": 39742,
+                        "implemented": true,
+                        "kind": "constructor",
+                        "modifiers": [],
+                        "name": "",
+                        "nameLocation": "-1:-1:-1",
+                        "nodeType": "FunctionDefinition",
+                        "parameters": {
+                            "id": 39734,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "124:2:20"
+                        },
+                        "returnParameters": {
+                            "id": 39735,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "127:0:20"
+                        },
+                        "scope": 39852,
+                        "src": "113:51:20",
+                        "stateMutability": "nonpayable",
+                        "virtual": false,
+                        "visibility": "public"
+                    },
+                    {
+                        "constant": false,
+                        "functionSelector": "b69ef8a8",
+                        "id": 39744,
+                        "mutability": "mutable",
+                        "name": "balance",
+                        "nameLocation": "184:7:20",
+                        "nodeType": "VariableDeclaration",
+                        "scope": 39852,
+                        "src": "172:19:20",
+                        "stateVariable": true,
+                        "storageLocation": "default",
+                        "typeDescriptions": {
+                            "typeIdentifier": "t_uint256",
+                            "typeString": "uint256"
+                        },
+                        "typeName": {
+                            "id": 39743,
+                            "name": "uint",
+                            "nodeType": "ElementaryTypeName",
+                            "src": "172:4:20",
+                            "typeDescriptions": {
+                                "typeIdentifier": "t_uint256",
+                                "typeString": "uint256"
+                            }
+                        },
+                        "visibility": "public"
+                    },
+                    {
+                        "body": {
+                            "id": 39755,
+                            "nodeType": "Block",
+                            "src": "219:102:20",
+                            "statements": [
+                                {
+                                    "expression": {
+                                        "arguments": [
+                                            {
+                                                "commonType": {
+                                                    "typeIdentifier": "t_address",
+                                                    "typeString": "address"
+                                                },
+                                                "id": 39750,
+                                                "isConstant": false,
+                                                "isLValue": false,
+                                                "isPure": false,
+                                                "lValueRequested": false,
+                                                "leftExpression": {
+                                                    "expression": {
+                                                        "id": 39747,
+                                                        "name": "msg",
+                                                        "nodeType": "Identifier",
+                                                        "overloadedDeclarations": [],
+                                                        "referencedDeclaration": 4294967281,
+                                                        "src": "238:3:20",
+                                                        "typeDescriptions": {
+                                                            "typeIdentifier": "t_magic_message",
+                                                            "typeString": "msg"
+                                                        }
+                                                    },
+                                                    "id": 39748,
+                                                    "isConstant": false,
+                                                    "isLValue": false,
+                                                    "isPure": false,
+                                                    "lValueRequested": false,
+                                                    "memberLocation": "242:6:20",
+                                                    "memberName": "sender",
+                                                    "nodeType": "MemberAccess",
+                                                    "src": "238:10:20",
+                                                    "typeDescriptions": {
+                                                        "typeIdentifier": "t_address",
+                                                        "typeString": "address"
+                                                    }
+                                                },
+                                                "nodeType": "BinaryOperation",
+                                                "operator": "==",
+                                                "rightExpression": {
+                                                    "id": 39749,
+                                                    "name": "OWNER",
+                                                    "nodeType": "Identifier",
+                                                    "overloadedDeclarations": [],
+                                                    "referencedDeclaration": 39733,
+                                                    "src": "252:5:20",
+                                                    "typeDescriptions": {
+                                                        "typeIdentifier": "t_address",
+                                                        "typeString": "address"
+                                                    }
+                                                },
+                                                "src": "238:19:20",
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_bool",
+                                                    "typeString": "bool"
+                                                }
+                                            },
+                                            {
+                                                "hexValue": "596f7520617265206e6f7420746865206f776e6572206f66207468697320636f6e74726163742e",
+                                                "id": 39751,
+                                                "isConstant": false,
+                                                "isLValue": false,
+                                                "isPure": true,
+                                                "kind": "string",
+                                                "lValueRequested": false,
+                                                "nodeType": "Literal",
+                                                "src": "259:41:20",
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_stringliteral_a146dc6e77a83ea7c39dc5b815c2f1f3ecf9babcf93934d341eb102bc1f37355",
+                                                    "typeString": "literal_string \"You are not the owner of this contract.\""
+                                                },
+                                                "value": "You are not the owner of this contract."
+                                            }
+                                        ],
+                                        "expression": {
+                                            "argumentTypes": [
+                                                {
+                                                    "typeIdentifier": "t_bool",
+                                                    "typeString": "bool"
+                                                },
+                                                {
+                                                    "typeIdentifier": "t_stringliteral_a146dc6e77a83ea7c39dc5b815c2f1f3ecf9babcf93934d341eb102bc1f37355",
+                                                    "typeString": "literal_string \"You are not the owner of this contract.\""
+                                                }
+                                            ],
+                                            "id": 39746,
+                                            "name": "require",
+                                            "nodeType": "Identifier",
+                                            "overloadedDeclarations": [
+                                                4294967278,
+                                                4294967278,
+                                                4294967278
+                                            ],
+                                            "referencedDeclaration": 4294967278,
+                                            "src": "230:7:20",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_function_require_pure$_t_bool_$_t_string_memory_ptr_$returns$__$",
+                                                "typeString": "function (bool,string memory) pure"
+                                            }
+                                        },
+                                        "id": 39752,
+                                        "isConstant": false,
+                                        "isLValue": false,
+                                        "isPure": false,
+                                        "kind": "functionCall",
+                                        "lValueRequested": false,
+                                        "nameLocations": [],
+                                        "names": [],
+                                        "nodeType": "FunctionCall",
+                                        "src": "230:71:20",
+                                        "tryCall": false,
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_tuple$__$",
+                                            "typeString": "tuple()"
+                                        }
+                                    },
+                                    "id": 39753,
+                                    "nodeType": "ExpressionStatement",
+                                    "src": "230:71:20"
+                                },
+                                {
+                                    "id": 39754,
+                                    "nodeType": "PlaceholderStatement",
+                                    "src": "312:1:20"
+                                }
+                            ]
+                        },
+                        "id": 39756,
+                        "name": "IsOwner",
+                        "nameLocation": "209:7:20",
+                        "nodeType": "ModifierDefinition",
+                        "parameters": {
+                            "id": 39745,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "216:2:20"
+                        },
+                        "src": "200:121:20",
+                        "virtual": false,
+                        "visibility": "internal"
+                    },
+                    {
+                        "body": {
+                            "id": 39764,
+                            "nodeType": "Block",
+                            "src": "366:39:20",
+                            "statements": [
+                                {
+                                    "expression": {
+                                        "id": 39762,
+                                        "isConstant": false,
+                                        "isLValue": false,
+                                        "isPure": false,
+                                        "lValueRequested": false,
+                                        "leftHandSide": {
+                                            "id": 39759,
+                                            "name": "balance",
+                                            "nodeType": "Identifier",
+                                            "overloadedDeclarations": [],
+                                            "referencedDeclaration": 39744,
+                                            "src": "377:7:20",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_uint256",
+                                                "typeString": "uint256"
+                                            }
+                                        },
+                                        "nodeType": "Assignment",
+                                        "operator": "+=",
+                                        "rightHandSide": {
+                                            "expression": {
+                                                "id": 39760,
+                                                "name": "msg",
+                                                "nodeType": "Identifier",
+                                                "overloadedDeclarations": [],
+                                                "referencedDeclaration": 4294967281,
+                                                "src": "388:3:20",
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_magic_message",
+                                                    "typeString": "msg"
+                                                }
+                                            },
+                                            "id": 39761,
+                                            "isConstant": false,
+                                            "isLValue": false,
+                                            "isPure": false,
+                                            "lValueRequested": false,
+                                            "memberLocation": "392:5:20",
+                                            "memberName": "value",
+                                            "nodeType": "MemberAccess",
+                                            "src": "388:9:20",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_uint256",
+                                                "typeString": "uint256"
+                                            }
+                                        },
+                                        "src": "377:20:20",
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_uint256",
+                                            "typeString": "uint256"
+                                        }
+                                    },
+                                    "id": 39763,
+                                    "nodeType": "ExpressionStatement",
+                                    "src": "377:20:20"
+                                }
+                            ]
+                        },
+                        "functionSelector": "da68b4b4",
+                        "id": 39765,
+                        "implemented": true,
+                        "kind": "function",
+                        "modifiers": [],
+                        "name": "Deposite",
+                        "nameLocation": "338:8:20",
+                        "nodeType": "FunctionDefinition",
+                        "parameters": {
+                            "id": 39757,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "346:2:20"
+                        },
+                        "returnParameters": {
+                            "id": 39758,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "366:0:20"
+                        },
+                        "scope": 39852,
+                        "src": "329:76:20",
+                        "stateMutability": "payable",
+                        "virtual": false,
+                        "visibility": "external"
+                    },
+                    {
+                        "body": {
+                            "id": 39774,
+                            "nodeType": "Block",
+                            "src": "481:33:20",
+                            "statements": [
+                                {
+                                    "expression": {
+                                        "id": 39772,
+                                        "name": "balance",
+                                        "nodeType": "Identifier",
+                                        "overloadedDeclarations": [],
+                                        "referencedDeclaration": 39744,
+                                        "src": "499:7:20",
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_uint256",
+                                            "typeString": "uint256"
+                                        }
+                                    },
+                                    "functionReturnParameters": 39771,
+                                    "id": 39773,
+                                    "nodeType": "Return",
+                                    "src": "492:14:20"
+                                }
+                            ]
+                        },
+                        "functionSelector": "da65d989",
+                        "id": 39775,
+                        "implemented": true,
+                        "kind": "function",
+                        "modifiers": [
+                            {
+                                "id": 39768,
+                                "kind": "modifierInvocation",
+                                "modifierName": {
+                                    "id": 39767,
+                                    "name": "IsOwner",
+                                    "nameLocations": [
+                                        "459:7:20"
+                                    ],
+                                    "nodeType": "IdentifierPath",
+                                    "referencedDeclaration": 39756,
+                                    "src": "459:7:20"
+                                },
+                                "nodeType": "ModifierInvocation",
+                                "src": "459:7:20"
+                            }
+                        ],
+                        "name": "ReturnCurrentBalance",
+                        "nameLocation": "422:20:20",
+                        "nodeType": "FunctionDefinition",
+                        "parameters": {
+                            "id": 39766,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "442:2:20"
+                        },
+                        "returnParameters": {
+                            "id": 39771,
+                            "nodeType": "ParameterList",
+                            "parameters": [
+                                {
+                                    "constant": false,
+                                    "id": 39770,
+                                    "mutability": "mutable",
+                                    "name": "",
+                                    "nameLocation": "-1:-1:-1",
+                                    "nodeType": "VariableDeclaration",
+                                    "scope": 39775,
+                                    "src": "475:4:20",
+                                    "stateVariable": false,
+                                    "storageLocation": "default",
+                                    "typeDescriptions": {
+                                        "typeIdentifier": "t_uint256",
+                                        "typeString": "uint256"
+                                    },
+                                    "typeName": {
+                                        "id": 39769,
+                                        "name": "uint",
+                                        "nodeType": "ElementaryTypeName",
+                                        "src": "475:4:20",
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_uint256",
+                                            "typeString": "uint256"
+                                        }
+                                    },
+                                    "visibility": "internal"
+                                }
+                            ],
+                            "src": "474:6:20"
+                        },
+                        "scope": 39852,
+                        "src": "413:101:20",
+                        "stateMutability": "view",
+                        "virtual": false,
+                        "visibility": "external"
+                    },
+                    {
+                        "body": {
+                            "id": 39801,
+                            "nodeType": "Block",
+                            "src": "570:148:20",
+                            "statements": [
+                                {
+                                    "expression": {
+                                        "arguments": [
+                                            {
+                                                "commonType": {
+                                                    "typeIdentifier": "t_uint256",
+                                                    "typeString": "uint256"
+                                                },
+                                                "id": 39785,
+                                                "isConstant": false,
+                                                "isLValue": false,
+                                                "isPure": false,
+                                                "lValueRequested": false,
+                                                "leftExpression": {
+                                                    "id": 39783,
+                                                    "name": "balance",
+                                                    "nodeType": "Identifier",
+                                                    "overloadedDeclarations": [],
+                                                    "referencedDeclaration": 39744,
+                                                    "src": "589:7:20",
+                                                    "typeDescriptions": {
+                                                        "typeIdentifier": "t_uint256",
+                                                        "typeString": "uint256"
+                                                    }
+                                                },
+                                                "nodeType": "BinaryOperation",
+                                                "operator": ">=",
+                                                "rightExpression": {
+                                                    "id": 39784,
+                                                    "name": "amount",
+                                                    "nodeType": "Identifier",
+                                                    "overloadedDeclarations": [],
+                                                    "referencedDeclaration": 39777,
+                                                    "src": "600:6:20",
+                                                    "typeDescriptions": {
+                                                        "typeIdentifier": "t_uint256",
+                                                        "typeString": "uint256"
+                                                    }
+                                                },
+                                                "src": "589:17:20",
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_bool",
+                                                    "typeString": "bool"
+                                                }
+                                            },
+                                            {
+                                                "hexValue": "496e73756666696369656e7420636f6e74726163742062616c616e6365",
+                                                "id": 39786,
+                                                "isConstant": false,
+                                                "isLValue": false,
+                                                "isPure": true,
+                                                "kind": "string",
+                                                "lValueRequested": false,
+                                                "nodeType": "Literal",
+                                                "src": "608:31:20",
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_stringliteral_ec83fd00432662dbf5dd2aac1f81c346fbe87acecf7cd3f016ab25f549f71749",
+                                                    "typeString": "literal_string \"Insufficient contract balance\""
+                                                },
+                                                "value": "Insufficient contract balance"
+                                            }
+                                        ],
+                                        "expression": {
+                                            "argumentTypes": [
+                                                {
+                                                    "typeIdentifier": "t_bool",
+                                                    "typeString": "bool"
+                                                },
+                                                {
+                                                    "typeIdentifier": "t_stringliteral_ec83fd00432662dbf5dd2aac1f81c346fbe87acecf7cd3f016ab25f549f71749",
+                                                    "typeString": "literal_string \"Insufficient contract balance\""
+                                                }
+                                            ],
+                                            "id": 39782,
+                                            "name": "require",
+                                            "nodeType": "Identifier",
+                                            "overloadedDeclarations": [
+                                                4294967278,
+                                                4294967278,
+                                                4294967278
+                                            ],
+                                            "referencedDeclaration": 4294967278,
+                                            "src": "581:7:20",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_function_require_pure$_t_bool_$_t_string_memory_ptr_$returns$__$",
+                                                "typeString": "function (bool,string memory) pure"
+                                            }
+                                        },
+                                        "id": 39787,
+                                        "isConstant": false,
+                                        "isLValue": false,
+                                        "isPure": false,
+                                        "kind": "functionCall",
+                                        "lValueRequested": false,
+                                        "nameLocations": [],
+                                        "names": [],
+                                        "nodeType": "FunctionCall",
+                                        "src": "581:59:20",
+                                        "tryCall": false,
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_tuple$__$",
+                                            "typeString": "tuple()"
+                                        }
+                                    },
+                                    "id": 39788,
+                                    "nodeType": "ExpressionStatement",
+                                    "src": "581:59:20"
+                                },
+                                {
+                                    "expression": {
+                                        "id": 39791,
+                                        "isConstant": false,
+                                        "isLValue": false,
+                                        "isPure": false,
+                                        "lValueRequested": false,
+                                        "leftHandSide": {
+                                            "id": 39789,
+                                            "name": "balance",
+                                            "nodeType": "Identifier",
+                                            "overloadedDeclarations": [],
+                                            "referencedDeclaration": 39744,
+                                            "src": "651:7:20",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_uint256",
+                                                "typeString": "uint256"
+                                            }
+                                        },
+                                        "nodeType": "Assignment",
+                                        "operator": "-=",
+                                        "rightHandSide": {
+                                            "id": 39790,
+                                            "name": "amount",
+                                            "nodeType": "Identifier",
+                                            "overloadedDeclarations": [],
+                                            "referencedDeclaration": 39777,
+                                            "src": "662:6:20",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_uint256",
+                                                "typeString": "uint256"
+                                            }
+                                        },
+                                        "src": "651:17:20",
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_uint256",
+                                            "typeString": "uint256"
+                                        }
+                                    },
+                                    "id": 39792,
+                                    "nodeType": "ExpressionStatement",
+                                    "src": "651:17:20"
+                                },
+                                {
+                                    "expression": {
+                                        "arguments": [
+                                            {
+                                                "id": 39798,
+                                                "name": "amount",
+                                                "nodeType": "Identifier",
+                                                "overloadedDeclarations": [],
+                                                "referencedDeclaration": 39777,
+                                                "src": "703:6:20",
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_uint256",
+                                                    "typeString": "uint256"
+                                                }
+                                            }
+                                        ],
+                                        "expression": {
+                                            "argumentTypes": [
+                                                {
+                                                    "typeIdentifier": "t_uint256",
+                                                    "typeString": "uint256"
+                                                }
+                                            ],
+                                            "expression": {
+                                                "arguments": [
+                                                    {
+                                                        "id": 39795,
+                                                        "name": "OWNER",
+                                                        "nodeType": "Identifier",
+                                                        "overloadedDeclarations": [],
+                                                        "referencedDeclaration": 39733,
+                                                        "src": "687:5:20",
+                                                        "typeDescriptions": {
+                                                            "typeIdentifier": "t_address",
+                                                            "typeString": "address"
+                                                        }
+                                                    }
+                                                ],
+                                                "expression": {
+                                                    "argumentTypes": [
+                                                        {
+                                                            "typeIdentifier": "t_address",
+                                                            "typeString": "address"
+                                                        }
+                                                    ],
+                                                    "id": 39794,
+                                                    "isConstant": false,
+                                                    "isLValue": false,
+                                                    "isPure": true,
+                                                    "lValueRequested": false,
+                                                    "nodeType": "ElementaryTypeNameExpression",
+                                                    "src": "679:8:20",
+                                                    "typeDescriptions": {
+                                                        "typeIdentifier": "t_type$_t_address_payable_$",
+                                                        "typeString": "type(address payable)"
+                                                    },
+                                                    "typeName": {
+                                                        "id": 39793,
+                                                        "name": "address",
+                                                        "nodeType": "ElementaryTypeName",
+                                                        "src": "679:8:20",
+                                                        "stateMutability": "payable",
+                                                        "typeDescriptions": {}
+                                                    }
+                                                },
+                                                "id": 39796,
+                                                "isConstant": false,
+                                                "isLValue": false,
+                                                "isPure": false,
+                                                "kind": "typeConversion",
+                                                "lValueRequested": false,
+                                                "nameLocations": [],
+                                                "names": [],
+                                                "nodeType": "FunctionCall",
+                                                "src": "679:14:20",
+                                                "tryCall": false,
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_address_payable",
+                                                    "typeString": "address payable"
+                                                }
+                                            },
+                                            "id": 39797,
+                                            "isConstant": false,
+                                            "isLValue": false,
+                                            "isPure": false,
+                                            "lValueRequested": false,
+                                            "memberLocation": "694:8:20",
+                                            "memberName": "transfer",
+                                            "nodeType": "MemberAccess",
+                                            "src": "679:23:20",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_function_transfer_nonpayable$_t_uint256_$returns$__$",
+                                                "typeString": "function (uint256)"
+                                            }
+                                        },
+                                        "id": 39799,
+                                        "isConstant": false,
+                                        "isLValue": false,
+                                        "isPure": false,
+                                        "kind": "functionCall",
+                                        "lValueRequested": false,
+                                        "nameLocations": [],
+                                        "names": [],
+                                        "nodeType": "FunctionCall",
+                                        "src": "679:31:20",
+                                        "tryCall": false,
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_tuple$__$",
+                                            "typeString": "tuple()"
+                                        }
+                                    },
+                                    "id": 39800,
+                                    "nodeType": "ExpressionStatement",
+                                    "src": "679:31:20"
+                                }
+                            ]
+                        },
+                        "functionSelector": "5b6b431d",
+                        "id": 39802,
+                        "implemented": true,
+                        "kind": "function",
+                        "modifiers": [
+                            {
+                                "id": 39780,
+                                "kind": "modifierInvocation",
+                                "modifierName": {
+                                    "id": 39779,
+                                    "name": "IsOwner",
+                                    "nameLocations": [
+                                        "562:7:20"
+                                    ],
+                                    "nodeType": "IdentifierPath",
+                                    "referencedDeclaration": 39756,
+                                    "src": "562:7:20"
+                                },
+                                "nodeType": "ModifierInvocation",
+                                "src": "562:7:20"
+                            }
+                        ],
+                        "name": "Withdraw",
+                        "nameLocation": "531:8:20",
+                        "nodeType": "FunctionDefinition",
+                        "parameters": {
+                            "id": 39778,
+                            "nodeType": "ParameterList",
+                            "parameters": [
+                                {
+                                    "constant": false,
+                                    "id": 39777,
+                                    "mutability": "mutable",
+                                    "name": "amount",
+                                    "nameLocation": "545:6:20",
+                                    "nodeType": "VariableDeclaration",
+                                    "scope": 39802,
+                                    "src": "540:11:20",
+                                    "stateVariable": false,
+                                    "storageLocation": "default",
+                                    "typeDescriptions": {
+                                        "typeIdentifier": "t_uint256",
+                                        "typeString": "uint256"
+                                    },
+                                    "typeName": {
+                                        "id": 39776,
+                                        "name": "uint",
+                                        "nodeType": "ElementaryTypeName",
+                                        "src": "540:4:20",
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_uint256",
+                                            "typeString": "uint256"
+                                        }
+                                    },
+                                    "visibility": "internal"
+                                }
+                            ],
+                            "src": "539:13:20"
+                        },
+                        "returnParameters": {
+                            "id": 39781,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "570:0:20"
+                        },
+                        "scope": 39852,
+                        "src": "522:196:20",
+                        "stateMutability": "nonpayable",
+                        "virtual": false,
+                        "visibility": "external"
+                    },
+                    {
+                        "body": {
+                            "id": 39823,
+                            "nodeType": "Block",
+                            "src": "771:104:20",
+                            "statements": [
+                                {
+                                    "assignments": [
+                                        39808
+                                    ],
+                                    "declarations": [
+                                        {
+                                            "constant": false,
+                                            "id": 39808,
+                                            "mutability": "mutable",
+                                            "name": "amount",
+                                            "nameLocation": "787:6:20",
+                                            "nodeType": "VariableDeclaration",
+                                            "scope": 39823,
+                                            "src": "782:11:20",
+                                            "stateVariable": false,
+                                            "storageLocation": "default",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_uint256",
+                                                "typeString": "uint256"
+                                            },
+                                            "typeName": {
+                                                "id": 39807,
+                                                "name": "uint",
+                                                "nodeType": "ElementaryTypeName",
+                                                "src": "782:4:20",
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_uint256",
+                                                    "typeString": "uint256"
+                                                }
+                                            },
+                                            "visibility": "internal"
+                                        }
+                                    ],
+                                    "id": 39810,
+                                    "initialValue": {
+                                        "id": 39809,
+                                        "name": "balance",
+                                        "nodeType": "Identifier",
+                                        "overloadedDeclarations": [],
+                                        "referencedDeclaration": 39744,
+                                        "src": "796:7:20",
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_uint256",
+                                            "typeString": "uint256"
+                                        }
+                                    },
+                                    "nodeType": "VariableDeclarationStatement",
+                                    "src": "782:21:20"
+                                },
+                                {
+                                    "expression": {
+                                        "id": 39813,
+                                        "isConstant": false,
+                                        "isLValue": false,
+                                        "isPure": false,
+                                        "lValueRequested": false,
+                                        "leftHandSide": {
+                                            "id": 39811,
+                                            "name": "balance",
+                                            "nodeType": "Identifier",
+                                            "overloadedDeclarations": [],
+                                            "referencedDeclaration": 39744,
+                                            "src": "814:7:20",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_uint256",
+                                                "typeString": "uint256"
+                                            }
+                                        },
+                                        "nodeType": "Assignment",
+                                        "operator": "=",
+                                        "rightHandSide": {
+                                            "hexValue": "30",
+                                            "id": 39812,
+                                            "isConstant": false,
+                                            "isLValue": false,
+                                            "isPure": true,
+                                            "kind": "number",
+                                            "lValueRequested": false,
+                                            "nodeType": "Literal",
+                                            "src": "824:1:20",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_rational_0_by_1",
+                                                "typeString": "int_const 0"
+                                            },
+                                            "value": "0"
+                                        },
+                                        "src": "814:11:20",
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_uint256",
+                                            "typeString": "uint256"
+                                        }
+                                    },
+                                    "id": 39814,
+                                    "nodeType": "ExpressionStatement",
+                                    "src": "814:11:20"
+                                },
+                                {
+                                    "expression": {
+                                        "arguments": [
+                                            {
+                                                "id": 39820,
+                                                "name": "amount",
+                                                "nodeType": "Identifier",
+                                                "overloadedDeclarations": [],
+                                                "referencedDeclaration": 39808,
+                                                "src": "860:6:20",
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_uint256",
+                                                    "typeString": "uint256"
+                                                }
+                                            }
+                                        ],
+                                        "expression": {
+                                            "argumentTypes": [
+                                                {
+                                                    "typeIdentifier": "t_uint256",
+                                                    "typeString": "uint256"
+                                                }
+                                            ],
+                                            "expression": {
+                                                "arguments": [
+                                                    {
+                                                        "id": 39817,
+                                                        "name": "OWNER",
+                                                        "nodeType": "Identifier",
+                                                        "overloadedDeclarations": [],
+                                                        "referencedDeclaration": 39733,
+                                                        "src": "844:5:20",
+                                                        "typeDescriptions": {
+                                                            "typeIdentifier": "t_address",
+                                                            "typeString": "address"
+                                                        }
+                                                    }
+                                                ],
+                                                "expression": {
+                                                    "argumentTypes": [
+                                                        {
+                                                            "typeIdentifier": "t_address",
+                                                            "typeString": "address"
+                                                        }
+                                                    ],
+                                                    "id": 39816,
+                                                    "isConstant": false,
+                                                    "isLValue": false,
+                                                    "isPure": true,
+                                                    "lValueRequested": false,
+                                                    "nodeType": "ElementaryTypeNameExpression",
+                                                    "src": "836:8:20",
+                                                    "typeDescriptions": {
+                                                        "typeIdentifier": "t_type$_t_address_payable_$",
+                                                        "typeString": "type(address payable)"
+                                                    },
+                                                    "typeName": {
+                                                        "id": 39815,
+                                                        "name": "address",
+                                                        "nodeType": "ElementaryTypeName",
+                                                        "src": "836:8:20",
+                                                        "stateMutability": "payable",
+                                                        "typeDescriptions": {}
+                                                    }
+                                                },
+                                                "id": 39818,
+                                                "isConstant": false,
+                                                "isLValue": false,
+                                                "isPure": false,
+                                                "kind": "typeConversion",
+                                                "lValueRequested": false,
+                                                "nameLocations": [],
+                                                "names": [],
+                                                "nodeType": "FunctionCall",
+                                                "src": "836:14:20",
+                                                "tryCall": false,
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_address_payable",
+                                                    "typeString": "address payable"
+                                                }
+                                            },
+                                            "id": 39819,
+                                            "isConstant": false,
+                                            "isLValue": false,
+                                            "isPure": false,
+                                            "lValueRequested": false,
+                                            "memberLocation": "851:8:20",
+                                            "memberName": "transfer",
+                                            "nodeType": "MemberAccess",
+                                            "src": "836:23:20",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_function_transfer_nonpayable$_t_uint256_$returns$__$",
+                                                "typeString": "function (uint256)"
+                                            }
+                                        },
+                                        "id": 39821,
+                                        "isConstant": false,
+                                        "isLValue": false,
+                                        "isPure": false,
+                                        "kind": "functionCall",
+                                        "lValueRequested": false,
+                                        "nameLocations": [],
+                                        "names": [],
+                                        "nodeType": "FunctionCall",
+                                        "src": "836:31:20",
+                                        "tryCall": false,
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_tuple$__$",
+                                            "typeString": "tuple()"
+                                        }
+                                    },
+                                    "id": 39822,
+                                    "nodeType": "ExpressionStatement",
+                                    "src": "836:31:20"
+                                }
+                            ]
+                        },
+                        "functionSelector": "61bbd6eb",
+                        "id": 39824,
+                        "implemented": true,
+                        "kind": "function",
+                        "modifiers": [
+                            {
+                                "id": 39805,
+                                "kind": "modifierInvocation",
+                                "modifierName": {
+                                    "id": 39804,
+                                    "name": "IsOwner",
+                                    "nameLocations": [
+                                        "763:7:20"
+                                    ],
+                                    "nodeType": "IdentifierPath",
+                                    "referencedDeclaration": 39756,
+                                    "src": "763:7:20"
+                                },
+                                "nodeType": "ModifierInvocation",
+                                "src": "763:7:20"
+                            }
+                        ],
+                        "name": "WithdrawAllMoney",
+                        "nameLocation": "735:16:20",
+                        "nodeType": "FunctionDefinition",
+                        "parameters": {
+                            "id": 39803,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "751:2:20"
+                        },
+                        "returnParameters": {
+                            "id": 39806,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "771:0:20"
+                        },
+                        "scope": 39852,
+                        "src": "726:149:20",
+                        "stateMutability": "nonpayable",
+                        "virtual": false,
+                        "visibility": "external"
+                    },
+                    {
+                        "body": {
+                            "id": 39850,
+                            "nodeType": "Block",
+                            "src": "961:143:20",
+                            "statements": [
+                                {
+                                    "expression": {
+                                        "arguments": [
+                                            {
+                                                "commonType": {
+                                                    "typeIdentifier": "t_uint256",
+                                                    "typeString": "uint256"
+                                                },
+                                                "id": 39836,
+                                                "isConstant": false,
+                                                "isLValue": false,
+                                                "isPure": false,
+                                                "lValueRequested": false,
+                                                "leftExpression": {
+                                                    "id": 39834,
+                                                    "name": "balance",
+                                                    "nodeType": "Identifier",
+                                                    "overloadedDeclarations": [],
+                                                    "referencedDeclaration": 39744,
+                                                    "src": "980:7:20",
+                                                    "typeDescriptions": {
+                                                        "typeIdentifier": "t_uint256",
+                                                        "typeString": "uint256"
+                                                    }
+                                                },
+                                                "nodeType": "BinaryOperation",
+                                                "operator": ">=",
+                                                "rightExpression": {
+                                                    "id": 39835,
+                                                    "name": "amount",
+                                                    "nodeType": "Identifier",
+                                                    "overloadedDeclarations": [],
+                                                    "referencedDeclaration": 39828,
+                                                    "src": "991:6:20",
+                                                    "typeDescriptions": {
+                                                        "typeIdentifier": "t_uint256",
+                                                        "typeString": "uint256"
+                                                    }
+                                                },
+                                                "src": "980:17:20",
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_bool",
+                                                    "typeString": "bool"
+                                                }
+                                            },
+                                            {
+                                                "hexValue": "496e73756666696369656e7420636f6e74726163742062616c616e6365",
+                                                "id": 39837,
+                                                "isConstant": false,
+                                                "isLValue": false,
+                                                "isPure": true,
+                                                "kind": "string",
+                                                "lValueRequested": false,
+                                                "nodeType": "Literal",
+                                                "src": "999:31:20",
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_stringliteral_ec83fd00432662dbf5dd2aac1f81c346fbe87acecf7cd3f016ab25f549f71749",
+                                                    "typeString": "literal_string \"Insufficient contract balance\""
+                                                },
+                                                "value": "Insufficient contract balance"
+                                            }
+                                        ],
+                                        "expression": {
+                                            "argumentTypes": [
+                                                {
+                                                    "typeIdentifier": "t_bool",
+                                                    "typeString": "bool"
+                                                },
+                                                {
+                                                    "typeIdentifier": "t_stringliteral_ec83fd00432662dbf5dd2aac1f81c346fbe87acecf7cd3f016ab25f549f71749",
+                                                    "typeString": "literal_string \"Insufficient contract balance\""
+                                                }
+                                            ],
+                                            "id": 39833,
+                                            "name": "require",
+                                            "nodeType": "Identifier",
+                                            "overloadedDeclarations": [
+                                                4294967278,
+                                                4294967278,
+                                                4294967278
+                                            ],
+                                            "referencedDeclaration": 4294967278,
+                                            "src": "972:7:20",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_function_require_pure$_t_bool_$_t_string_memory_ptr_$returns$__$",
+                                                "typeString": "function (bool,string memory) pure"
+                                            }
+                                        },
+                                        "id": 39838,
+                                        "isConstant": false,
+                                        "isLValue": false,
+                                        "isPure": false,
+                                        "kind": "functionCall",
+                                        "lValueRequested": false,
+                                        "nameLocations": [],
+                                        "names": [],
+                                        "nodeType": "FunctionCall",
+                                        "src": "972:59:20",
+                                        "tryCall": false,
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_tuple$__$",
+                                            "typeString": "tuple()"
+                                        }
+                                    },
+                                    "id": 39839,
+                                    "nodeType": "ExpressionStatement",
+                                    "src": "972:59:20"
+                                },
+                                {
+                                    "expression": {
+                                        "id": 39842,
+                                        "isConstant": false,
+                                        "isLValue": false,
+                                        "isPure": false,
+                                        "lValueRequested": false,
+                                        "leftHandSide": {
+                                            "id": 39840,
+                                            "name": "balance",
+                                            "nodeType": "Identifier",
+                                            "overloadedDeclarations": [],
+                                            "referencedDeclaration": 39744,
+                                            "src": "1042:7:20",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_uint256",
+                                                "typeString": "uint256"
+                                            }
+                                        },
+                                        "nodeType": "Assignment",
+                                        "operator": "-=",
+                                        "rightHandSide": {
+                                            "id": 39841,
+                                            "name": "amount",
+                                            "nodeType": "Identifier",
+                                            "overloadedDeclarations": [],
+                                            "referencedDeclaration": 39828,
+                                            "src": "1053:6:20",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_uint256",
+                                                "typeString": "uint256"
+                                            }
+                                        },
+                                        "src": "1042:17:20",
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_uint256",
+                                            "typeString": "uint256"
+                                        }
+                                    },
+                                    "id": 39843,
+                                    "nodeType": "ExpressionStatement",
+                                    "src": "1042:17:20"
+                                },
+                                {
+                                    "expression": {
+                                        "arguments": [
+                                            {
+                                                "id": 39847,
+                                                "name": "amount",
+                                                "nodeType": "Identifier",
+                                                "overloadedDeclarations": [],
+                                                "referencedDeclaration": 39828,
+                                                "src": "1089:6:20",
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_uint256",
+                                                    "typeString": "uint256"
+                                                }
+                                            }
+                                        ],
+                                        "expression": {
+                                            "argumentTypes": [
+                                                {
+                                                    "typeIdentifier": "t_uint256",
+                                                    "typeString": "uint256"
+                                                }
+                                            ],
+                                            "expression": {
+                                                "id": 39844,
+                                                "name": "recipient",
+                                                "nodeType": "Identifier",
+                                                "overloadedDeclarations": [],
+                                                "referencedDeclaration": 39826,
+                                                "src": "1070:9:20",
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_address_payable",
+                                                    "typeString": "address payable"
+                                                }
+                                            },
+                                            "id": 39846,
+                                            "isConstant": false,
+                                            "isLValue": false,
+                                            "isPure": false,
+                                            "lValueRequested": false,
+                                            "memberLocation": "1080:8:20",
+                                            "memberName": "transfer",
+                                            "nodeType": "MemberAccess",
+                                            "src": "1070:18:20",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_function_transfer_nonpayable$_t_uint256_$returns$__$",
+                                                "typeString": "function (uint256)"
+                                            }
+                                        },
+                                        "id": 39848,
+                                        "isConstant": false,
+                                        "isLValue": false,
+                                        "isPure": false,
+                                        "kind": "functionCall",
+                                        "lValueRequested": false,
+                                        "nameLocations": [],
+                                        "names": [],
+                                        "nodeType": "FunctionCall",
+                                        "src": "1070:26:20",
+                                        "tryCall": false,
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_tuple$__$",
+                                            "typeString": "tuple()"
+                                        }
+                                    },
+                                    "id": 39849,
+                                    "nodeType": "ExpressionStatement",
+                                    "src": "1070:26:20"
+                                }
+                            ]
+                        },
+                        "functionSelector": "e90c8cc1",
+                        "id": 39851,
+                        "implemented": true,
+                        "kind": "function",
+                        "modifiers": [
+                            {
+                                "id": 39831,
+                                "kind": "modifierInvocation",
+                                "modifierName": {
+                                    "id": 39830,
+                                    "name": "IsOwner",
+                                    "nameLocations": [
+                                        "953:7:20"
+                                    ],
+                                    "nodeType": "IdentifierPath",
+                                    "referencedDeclaration": 39756,
+                                    "src": "953:7:20"
+                                },
+                                "nodeType": "ModifierInvocation",
+                                "src": "953:7:20"
+                            }
+                        ],
+                        "name": "SendMoneyTo",
+                        "nameLocation": "892:11:20",
+                        "nodeType": "FunctionDefinition",
+                        "parameters": {
+                            "id": 39829,
+                            "nodeType": "ParameterList",
+                            "parameters": [
+                                {
+                                    "constant": false,
+                                    "id": 39826,
+                                    "mutability": "mutable",
+                                    "name": "recipient",
+                                    "nameLocation": "920:9:20",
+                                    "nodeType": "VariableDeclaration",
+                                    "scope": 39851,
+                                    "src": "904:25:20",
+                                    "stateVariable": false,
+                                    "storageLocation": "default",
+                                    "typeDescriptions": {
+                                        "typeIdentifier": "t_address_payable",
+                                        "typeString": "address payable"
+                                    },
+                                    "typeName": {
+                                        "id": 39825,
+                                        "name": "address",
+                                        "nodeType": "ElementaryTypeName",
+                                        "src": "904:15:20",
+                                        "stateMutability": "payable",
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_address_payable",
+                                            "typeString": "address payable"
+                                        }
+                                    },
+                                    "visibility": "internal"
+                                },
+                                {
+                                    "constant": false,
+                                    "id": 39828,
+                                    "mutability": "mutable",
+                                    "name": "amount",
+                                    "nameLocation": "936:6:20",
+                                    "nodeType": "VariableDeclaration",
+                                    "scope": 39851,
+                                    "src": "931:11:20",
+                                    "stateVariable": false,
+                                    "storageLocation": "default",
+                                    "typeDescriptions": {
+                                        "typeIdentifier": "t_uint256",
+                                        "typeString": "uint256"
+                                    },
+                                    "typeName": {
+                                        "id": 39827,
+                                        "name": "uint",
+                                        "nodeType": "ElementaryTypeName",
+                                        "src": "931:4:20",
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_uint256",
+                                            "typeString": "uint256"
+                                        }
+                                    },
+                                    "visibility": "internal"
+                                }
+                            ],
+                            "src": "903:40:20"
+                        },
+                        "returnParameters": {
+                            "id": 39832,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "961:0:20"
+                        },
+                        "scope": 39852,
+                        "src": "883:221:20",
+                        "stateMutability": "nonpayable",
+                        "virtual": false,
+                        "visibility": "external"
+                    }
+                ],
+                "scope": 39853,
+                "src": "61:1046:20",
+                "usedErrors": [],
+                "usedEvents": []
+            }
+        ],
+        "src": "33:1076:20"
+    },
+    "functionHashes": {
+        "Deposite()": "da68b4b4",
+        "OWNER()": "117803e3",
+        "ReturnCurrentBalance()": "da65d989",
+        "SendMoneyTo(address,uint256)": "e90c8cc1",
+        "Withdraw(uint256)": "5b6b431d",
+        "WithdrawAllMoney()": "61bbd6eb",
+        "balance()": "b69ef8a8"
+    },
+    "gasEstimates": {
+        "creation": {
+            "codeDepositCost": "149600",
+            "executionCost": "24436",
+            "totalCost": "174036"
+        },
+        "external": {
+            "Deposite()": "24460",
+            "OWNER()": "2265",
+            "ReturnCurrentBalance()": "4509",
+            "SendMoneyTo(address,uint256)": "infinite",
+            "Withdraw(uint256)": "infinite",
+            "WithdrawAllMoney()": "infinite",
+            "balance()": "2322"
+        }
+    }
+}
